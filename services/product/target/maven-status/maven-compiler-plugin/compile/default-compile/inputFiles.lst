@@ -1,0 +1,14 @@
+D:\fully-completed-microservices-Java-Springboot-main\fully-completed-microservices-Java-Springboot-main\services\product\src\main\java\com\alibou\ecommerce\product\ProductPurchaseResponse.java
+D:\fully-completed-microservices-Java-Springboot-main\fully-completed-microservices-Java-Springboot-main\services\product\src\main\java\com\alibou\ecommerce\product\ProductMapper.java
+D:\fully-completed-microservices-Java-Springboot-main\fully-completed-microservices-Java-Springboot-main\services\product\src\main\java\com\alibou\ecommerce\exception\ProductPurchaseException.java
+D:\fully-completed-microservices-Java-Springboot-main\fully-completed-microservices-Java-Springboot-main\services\product\src\main\java\com\alibou\ecommerce\handler\ErrorResponse.java
+D:\fully-completed-microservices-Java-Springboot-main\fully-completed-microservices-Java-Springboot-main\services\product\src\main\java\com\alibou\ecommerce\handler\GlobalExceptionHandler.java
+D:\fully-completed-microservices-Java-Springboot-main\fully-completed-microservices-Java-Springboot-main\services\product\src\main\java\com\alibou\ecommerce\ProductApplication.java
+D:\fully-completed-microservices-Java-Springboot-main\fully-completed-microservices-Java-Springboot-main\services\product\src\main\java\com\alibou\ecommerce\product\ProductPurchaseRequest.java
+D:\fully-completed-microservices-Java-Springboot-main\fully-completed-microservices-Java-Springboot-main\services\product\src\main\java\com\alibou\ecommerce\product\Product.java
+D:\fully-completed-microservices-Java-Springboot-main\fully-completed-microservices-Java-Springboot-main\services\product\src\main\java\com\alibou\ecommerce\product\ProductController.java
+D:\fully-completed-microservices-Java-Springboot-main\fully-completed-microservices-Java-Springboot-main\services\product\src\main\java\com\alibou\ecommerce\product\ProductRequest.java
+D:\fully-completed-microservices-Java-Springboot-main\fully-completed-microservices-Java-Springboot-main\services\product\src\main\java\com\alibou\ecommerce\category\Category.java
+D:\fully-completed-microservices-Java-Springboot-main\fully-completed-microservices-Java-Springboot-main\services\product\src\main\java\com\alibou\ecommerce\product\ProductRepository.java
+D:\fully-completed-microservices-Java-Springboot-main\fully-completed-microservices-Java-Springboot-main\services\product\src\main\java\com\alibou\ecommerce\product\ProductResponse.java
+D:\fully-completed-microservices-Java-Springboot-main\fully-completed-microservices-Java-Springboot-main\services\product\src\main\java\com\alibou\ecommerce\product\ProductService.java

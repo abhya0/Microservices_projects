@@ -1,0 +1,16 @@
+com\alibou\ecommerce\category\Category.class
+com\alibou\ecommerce\exception\ProductPurchaseException.class
+com\alibou\ecommerce\category\Category$CategoryBuilder.class
+com\alibou\ecommerce\product\ProductRequest.class
+com\alibou\ecommerce\product\ProductController.class
+com\alibou\ecommerce\handler\GlobalExceptionHandler.class
+com\alibou\ecommerce\product\ProductMapper.class
+com\alibou\ecommerce\product\ProductService.class
+com\alibou\ecommerce\product\ProductRepository.class
+com\alibou\ecommerce\product\ProductResponse.class
+com\alibou\ecommerce\ProductApplication.class
+com\alibou\ecommerce\product\ProductPurchaseRequest.class
+com\alibou\ecommerce\product\Product$ProductBuilder.class
+com\alibou\ecommerce\product\ProductPurchaseResponse.class
+com\alibou\ecommerce\handler\ErrorResponse.class
+com\alibou\ecommerce\product\Product.class
